@@ -1,9 +1,14 @@
 {
   "categories": [
     {
-      "key": "keychain",
-      "label": "Keychains",
+      "key": "keychain-2",
+      "label": "Keychain",
       "emoji": "🔑"
+    },
+    {
+      "key": "keychain",
+      "label": "Bunaii premium",
+      "emoji": "💚🤍"
     },
     {
       "key": "warmwear",
@@ -13,7 +18,7 @@
     {
       "key": "toys",
       "label": "Toys",
-      "emoji": "🪀"
+      "emoji": "🧸"
     },
     {
       "key": "under700",
@@ -44,6 +49,78 @@
     }
   ],
   "products": [
+    {
+      "id": 53,
+      "name": "Rangeen phool",
+      "category": "keychain",
+      "price": 1999,
+      "originalPrice": 2200,
+      "badge": "sale",
+      "rating": 5,
+      "desc": "A graceful handcrafted crochet bouquet featuring soft pastel blooms, made with premium acrylic yarn and wrapped in elegant premium packaging. A timeless gift that brings a touch of charm to every occasion. Premium Acrylic Yarn, Handmade, Elegant Bouquet Wrapping, Reusable & Long-lasting.",
+      "img": "images/product-mxcwz7d7.jpg",
+      "soldOut": false
+    },
+    {
+      "id": 52,
+      "name": "Mehroon phool",
+      "category": "keychain",
+      "price": 2100,
+      "originalPrice": null,
+      "badge": "bestseller",
+      "rating": 5,
+      "desc": "A graceful handcrafted crochet bouquet featuring soft pastel blooms, made with premium acrylic yarn and wrapped in elegant premium packaging. A timeless gift that brings a touch of charm to every occasion. Premium Acrylic Yarn, Handmade, Elegant Bouquet Wrapping, Reusable & Long-lasting.",
+      "img": "images/product-mxcwt0ps.jpg",
+      "soldOut": false
+    },
+    {
+      "id": 51,
+      "name": "Mini flower clip pair",
+      "category": "hair",
+      "price": 150,
+      "originalPrice": null,
+      "badge": null,
+      "rating": 5,
+      "desc": "",
+      "img": "images/product-mxcwlonc.jpg",
+      "soldOut": false
+    },
+    {
+      "id": 50,
+      "name": "Scrunchies combo",
+      "category": "hair",
+      "price": 189,
+      "originalPrice": null,
+      "badge": null,
+      "rating": 5,
+      "desc": "",
+      "img": "images/product-mxcwip3x.jpg",
+      "soldOut": false
+    },
+    {
+      "id": 49,
+      "name": "Scrunchies combo",
+      "category": "hair",
+      "price": 189,
+      "originalPrice": null,
+      "badge": null,
+      "rating": 5,
+      "desc": "",
+      "img": "images/product-mxcwd2aw.jpg",
+      "soldOut": false
+    },
+    {
+      "id": 48,
+      "name": "Gryffindor muffler",
+      "category": "warmwear",
+      "price": 999,
+      "originalPrice": 1200,
+      "badge": "bestseller",
+      "rating": 5,
+      "desc": "Stay warm and stylish with our handmade crochet muffler. Made with soft acrylic yarn. \nCare instructions;\n•handwash gently in cold water.\n•do not bleach \n•use mild detergent.\n•do not wring or twist.\n•store in a clean, dry place.",
+      "img": "images/product-mxcw4d2h.jpg",
+      "soldOut": false
+    },
     {
       "id": 47,
       "name": "Pink clip",
@@ -105,18 +182,6 @@
       "soldOut": false
     },
     {
-      "id": 12,
-      "name": "Aurora Bloom Bouquet",
-      "category": "keychain",
-      "price": 2200,
-      "originalPrice": null,
-      "badge": "new",
-      "rating": 5,
-      "desc": "A graceful handcrafted crochet bouquet featuring soft pastel blooms, made with premium acrylic yarn and wrapped in elegant premium packaging. A timeless gift that brings a touch of charm to every occasion. Premium Acrylic Yarn, Handmade, Elegant Bouquet Wrapping, Reusable & Long-lasting.",
-      "img": "Aurora bloom bouquet.webp",
-      "soldOut": false
-    },
-    {
       "id": 10,
       "name": "Surajmukhi Bouquet",
       "category": "keychain",
@@ -126,6 +191,18 @@
       "rating": 5,
       "desc": "A cheerful handcrafted crochet sunflower bouquet (Surajmukhi), made with premium acrylic yarn and wrapped beautifully. A timeless gift that brings warmth and sunshine to every occasion. Premium Acrylic Yarn, Handmade, Elegant Bouquet Wrapping, Reusable & Long-lasting.",
       "img": "Surajmukhi Bouquet.webp",
+      "soldOut": false
+    },
+    {
+      "id": 12,
+      "name": "Aurora Bloom Bouquet",
+      "category": "keychain",
+      "price": 2200,
+      "originalPrice": null,
+      "badge": "sale",
+      "rating": 5,
+      "desc": "A graceful handcrafted crochet bouquet featuring soft pastel blooms, made with premium acrylic yarn and wrapped in elegant premium packaging. A timeless gift that brings a touch of charm to every occasion. Premium Acrylic Yarn, Handmade, Elegant Bouquet Wrapping, Reusable & Long-lasting.",
+      "img": "Aurora bloom bouquet.webp",
       "soldOut": false
     },
     {
@@ -225,18 +302,6 @@
       "soldOut": false
     },
     {
-      "id": 36,
-      "name": "Teeth pillow",
-      "category": "plushies",
-      "price": 1899,
-      "originalPrice": null,
-      "badge": null,
-      "rating": 5,
-      "desc": "Adorable, handmade crochet pillow, carefully, crafted with softy and lots of love, perfect for gifting, collecting, or adding a cute touch to your space.\n\n• Material ; soft Yarn\n• type ; handmade crochet pillow \n• care ; gentle hand wash, recommended",
-      "img": "images/product-mwxow2yu.jpg",
-      "soldOut": false
-    },
-    {
       "id": 35,
       "name": "Daisy pillow",
       "category": "plushies",
@@ -246,6 +311,18 @@
       "rating": 5,
       "desc": "Adorable, handmade crochet pillow ,carefully, crafted with softy and lots of love, perfect for gifting, collecting, or adding a cute touch to your space.\n\n• Material ; soft Yarn\n• type ; handmade crochet pillow \n• care ; gentle hand wash, recommended",
       "img": "images/daisy-pillow-mwxozzve.jpg",
+      "soldOut": false
+    },
+    {
+      "id": 36,
+      "name": "Teeth pillow",
+      "category": "plushies",
+      "price": 1899,
+      "originalPrice": null,
+      "badge": null,
+      "rating": 5,
+      "desc": "Adorable, handmade crochet pillow, carefully, crafted with softy and lots of love, perfect for gifting, collecting, or adding a cute touch to your space.\n\n• Material ; soft Yarn\n• type ; handmade crochet pillow \n• care ; gentle hand wash, recommended",
+      "img": "images/product-mwxow2yu.jpg",
       "soldOut": false
     },
     {
@@ -261,18 +338,6 @@
       "soldOut": false
     },
     {
-      "id": 33,
-      "name": "Medium Duck",
-      "category": "toys",
-      "price": 350,
-      "originalPrice": null,
-      "badge": null,
-      "rating": 5,
-      "desc": "Adorable, handmade crochet toy, carefully, crafted with softy and lots of love, perfect for gifting, collecting, or adding a cute touch to your space.\n\n• Material ; soft Yarn\n• type ; handmade crochet toy \n• care ; gentle hand wash, recommended",
-      "img": "images/product-mwxomjnq.jpg",
-      "soldOut": false
-    },
-    {
       "id": 32,
       "name": "Bunny",
       "category": "toys",
@@ -282,6 +347,18 @@
       "rating": 5,
       "desc": "Adorable, handmade crochet toy, carefully, crafted with softy and lots of love, perfect for gifting, collecting, or adding a cute touch to your space.\n\n• Material ; soft Yarn\n• type ; handmade crochet toy \n• care ; gentle hand wash, recommended",
       "img": "images/product-mwxojbc3.jpg",
+      "soldOut": false
+    },
+    {
+      "id": 33,
+      "name": "Medium Duck",
+      "category": "toys",
+      "price": 350,
+      "originalPrice": null,
+      "badge": null,
+      "rating": 5,
+      "desc": "Adorable, handmade crochet toy, carefully, crafted with softy and lots of love, perfect for gifting, collecting, or adding a cute touch to your space.\n\n• Material ; soft Yarn\n• type ; handmade crochet toy \n• care ; gentle hand wash, recommended",
+      "img": "images/product-mwxomjnq.jpg",
       "soldOut": false
     },
     {
@@ -429,42 +506,6 @@
       "soldOut": false
     },
     {
-      "id": 17,
-      "name": "Evil eye",
-      "category": "keychain",
-      "price": 129,
-      "originalPrice": null,
-      "badge": null,
-      "rating": 5,
-      "desc": "Adorable handmade crochet keychains crafted with premium acrylic yarn, finished with a sturdy metal ring. A cute little detail for your bag, keys, or as a thoughtful small gift. 100% handcrafted by skilled women artisans, making every keychain unique. \nCare: Keep away from excessive moisture, dust gently with a soft dry cloth, store in a clean dry place.",
-      "img": "images/product-mwxmx2uq.jpg",
-      "soldOut": false
-    },
-    {
-      "id": 16,
-      "name": "Evil eye hanging",
-      "category": "keychain",
-      "price": 250,
-      "originalPrice": null,
-      "badge": null,
-      "rating": 5,
-      "desc": "Adorable handmade crochet keychains crafted with premium acrylic yarn, finished with a sturdy metal ring. A cute little detail for your bag, keys, or as a thoughtful small gift. 100% handcrafted by skilled women artisans, making every keychain unique. \nCare: Keep away from excessive moisture, dust gently with a soft dry cloth, store in a clean dry place.",
-      "img": "images/product-mwxmt41a.jpg",
-      "soldOut": false
-    },
-    {
-      "id": 15,
-      "name": "Trio fruit",
-      "category": "keychain",
-      "price": 230,
-      "originalPrice": null,
-      "badge": null,
-      "rating": 5,
-      "desc": "A handcrafted crochet keychain made with premium acrylic yarn .A timeless gift for every special occasion. Premium Acrylic Yarn, Handmade, cute bag accessories ,Reusable & Long-lasting.",
-      "img": "images/product-mwxmne65.jpg",
-      "soldOut": false
-    },
-    {
       "id": 1,
       "name": "White Daisy Tote Bag",
       "category": "bags",
@@ -522,30 +563,6 @@
       "rating": 5,
       "desc": "Adorable, handmade crochet toy, carefully, crafted with softy and lots of love, perfect for gifting, collecting, or adding a cute touch to your space.\n\n• Material ; soft Yarn\n• type ; handmade crochet toy \n• care ; gentle hand wash, recommended",
       "img": "images/crochet-plushie-mwxopvid.jpg",
-      "soldOut": false
-    },
-    {
-      "id": 6,
-      "name": "Pink daisy",
-      "category": "keychain",
-      "price": 129,
-      "originalPrice": null,
-      "badge": "bestseller",
-      "rating": 5,
-      "desc": "Adorable handmade crochet keychains crafted with premium acrylic yarn, finished with a sturdy metal ring. A cute little detail for your bag, keys, or as a thoughtful small gift. 100% handcrafted by skilled women artisans, making every keychain unique. Care: Keep away from excessive moisture, dust gently with a soft dry cloth, store in a clean dry place.",
-      "img": "images/crochet-keychain-mwxmr86j.jpg",
-      "soldOut": false
-    },
-    {
-      "id": 7,
-      "name": "Crochet Flower Pot",
-      "category": "keychain",
-      "price": 550,
-      "originalPrice": null,
-      "badge": "bestseller",
-      "rating": 5,
-      "desc": "A charming handcrafted crochet flower arrangement potted for everlasting display. Made with premium acrylic yarn and carefully assembled by skilled artisans, this piece brings a pop of handmade color to any shelf, desk or windowsill — without the upkeep of real flowers. Reusable and long-lasting. Care: Keep away from excessive moisture and direct sunlight, dust gently with a soft dry cloth, store in a clean dry place.",
-      "img": "images/crochet-flower-pot-mwq2tckm.jpg",
       "soldOut": false
     },
     {
