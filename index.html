@@ -2202,7 +2202,29 @@ function changeCartQty(id, delta) {
   updateCartUI();
 }
 
+/* Keep the basket in this browser, so it is still there after a reload */
+const CART_KEY = 'bunaii_cart';
+let cartReady = false;   /* don't overwrite the saved basket before products load */
+
+function saveCart() {
+  if (!cartReady) return;
+  try { localStorage.setItem(CART_KEY, JSON.stringify(cart.map(x => ({ id: x.id, qty: x.qty })))); } catch (e) {}
+}
+
+function restoreCart() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(CART_KEY)) || [];
+    cart = saved.flatMap(s => {
+      const p = PRODUCTS.find(x => x.id === s.id);
+      return p && !p.soldOut && s.qty > 0 ? [{ ...p, qty: s.qty }] : [];
+    });
+  } catch (e) {}
+  cartReady = true;
+  updateCartUI();
+}
+
 function updateCartUI() {
+  saveCart();
   const total    = cart.reduce((s,x) => s + x.qty, 0);
   const subtotal = cart.reduce((s,x) => s + x.price * x.qty, 0);
   const badge = document.getElementById('cartBadge');
@@ -2614,6 +2636,7 @@ document.addEventListener('DOMContentLoaded', () => {
     .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
     .then(data => {
       setCatalog(data);
+      restoreCart();
       updateCatCounts();
       renderProducts(PRODUCTS);
     })
