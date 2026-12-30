@@ -6,7 +6,8 @@ const reply = (status, body) => Response.json(body, { status });
 
 export default async (req) => {
   if (req.method !== 'POST') return reply(405, { error: 'Method not allowed' });
-  const { RAZORPAY_KEY_ID: id, RAZORPAY_KEY_SECRET: secret } = process.env;
+  const id = (process.env.RAZORPAY_KEY_ID || '').trim();
+  const secret = (process.env.RAZORPAY_KEY_SECRET || '').trim();
   if (!id || !secret) return reply(500, { error: 'Payment keys are not set up yet.' });
 
   try {
@@ -51,6 +52,6 @@ export default async (req) => {
     return reply(200, { key: id, orderId: order.id, amount: order.amount });
   } catch (err) {
     console.error('create-order failed:', err);
-    return reply(500, { error: 'Could not start the payment. Please try again.' });
+    return reply(500, { error: 'Could not start the payment (' + String(err.message).slice(0, 100) + '). Please try again.' });
   }
 };
