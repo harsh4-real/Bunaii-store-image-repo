@@ -1780,6 +1780,7 @@ input:-webkit-autofill,textarea:-webkit-autofill{
     <div id="shipFields" style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px">
       <input id="shipName" placeholder="Full name" autocomplete="name" aria-label="Full name" style="width:100%;min-width:0;padding:8px 10px;font-size:16px;border:1px solid var(--gold-pale);border-radius:8px;background:transparent;color:var(--head)">
       <input id="shipPhone" placeholder="Mobile (10 digits)" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" aria-label="Mobile number" style="width:100%;min-width:0;padding:8px 10px;font-size:16px;border:1px solid var(--gold-pale);border-radius:8px;background:transparent;color:var(--head)">
+      <input id="shipEmail" placeholder="Email address" type="email" autocomplete="email" aria-label="Email address" maxlength="120" style="width:100%;grid-column:1/-1;min-width:0;padding:8px 10px;font-size:16px;border:1px solid var(--gold-pale);border-radius:8px;background:transparent;color:var(--head)">
       <input id="shipAddress" placeholder="House, street, area, state" autocomplete="street-address" aria-label="Delivery address" maxlength="250" style="width:100%;grid-column:1/-1;min-width:0;padding:8px 10px;font-size:16px;border:1px solid var(--gold-pale);border-radius:8px;background:transparent;color:var(--head)">
       <input id="shipCity" placeholder="City" autocomplete="address-level2" aria-label="City" style="width:100%;min-width:0;padding:8px 10px;font-size:16px;border:1px solid var(--gold-pale);border-radius:8px;background:transparent;color:var(--head)">
       <input id="shipPin" placeholder="PIN code" inputmode="numeric" maxlength="6" autocomplete="postal-code" aria-label="PIN code" style="width:100%;min-width:0;padding:8px 10px;font-size:16px;border:1px solid var(--gold-pale);border-radius:8px;background:transparent;color:var(--head)">
@@ -2282,10 +2283,11 @@ async function startCheckout() {
   const val = id => document.getElementById(id).value.trim();
   const msg = document.getElementById('payMsg');
   const btn = document.getElementById('checkoutBtn');
-  const customer = { name: val('shipName'), phone: val('shipPhone'), address: val('shipAddress'), city: val('shipCity'), pincode: val('shipPin') };
+  const customer = { name: val('shipName'), email: val('shipEmail'), phone: val('shipPhone'), address: val('shipAddress'), city: val('shipCity'), pincode: val('shipPin') };
 
   msg.textContent = '';
   if (!customer.name || !customer.address || !customer.city) { msg.textContent = 'Please fill in your name, address and city.'; return; }
+  if (!/^[^\s@<>",;]+@[^\s@<>",;]+\.[^\s@<>",;]+$/.test(customer.email)) { msg.textContent = 'Please enter a valid email address.'; return; }
   if (!/^[6-9]\d{9}$/.test(customer.phone)) { msg.textContent = 'Please enter a 10-digit mobile number.'; return; }
   if (!/^[1-9]\d{5}$/.test(customer.pincode)) { msg.textContent = 'Please enter a 6-digit PIN code.'; return; }
   if (!window.Razorpay) { msg.textContent = 'Payment window did not load. Please refresh the page.'; return; }
@@ -2300,14 +2302,14 @@ async function startCheckout() {
       currency: 'INR',
       name: 'Bunaii Store',
       description: 'Order incl. ₹99 shipping',
-      prefill: { name: customer.name, contact: '+91' + customer.phone },
+      prefill: { name: customer.name, email: customer.email, contact: '+91' + customer.phone },
       handler: async response => {
         try {
           await postJSON('/.netlify/functions/verify-payment', response);
           cart = [];
           updateCartUI();
           toggleCart();
-          alert('Thank you! Your payment was successful.\nPayment ID: ' + response.razorpay_payment_id);
+          alert('Thank you! Your payment was successful.\nA confirmation email will be sent to ' + customer.email + '.\nPayment ID: ' + response.razorpay_payment_id);
         } catch (e) {
           alert('We could not confirm your payment. Please do not pay again. Contact us with Payment ID: ' + response.razorpay_payment_id);
         }
